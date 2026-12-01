@@ -32,6 +32,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [mattpocock/skills](https://github.com/mattpocock/skills) — TypeScript-focused Claude Code skills
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) — Researches what people said about a topic in the last 30 days (Reddit, X, HN, YouTube…)
 - [obra/superpowers](https://github.com/obra/superpowers) — Skill framework extending Claude Code's baseline capabilities
+- [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) — Official Obsidian skills: Markdown, Bases, JSON Canvas and the Obsidian CLI
 
 ## Tooling
 
@@ -45,6 +46,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [amosblomqvist/learnharness](https://github.com/amosblomqvist/learnharness) — Agent harness for learning: probes your level, plans a path, teaches step by step with checks (BYOK or Claude Code CLI)
 - [anomalyco/opencode](https://github.com/anomalyco/opencode) — Open-source terminal coding agent
 - [earendil-works/pi](https://github.com/earendil-works/pi) — Minimal, extensible coding agent harness you adapt yourself: no built-in sub-agents or plan mode
+- [n8n-io/nod](https://github.com/n8n-io/nod) — Personal agent from n8n with its own sandboxed computer and browser; runs locally with your model, asks before it acts
 - [NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent) — Agent framework from Nous Research
 
 ## Design & Web
