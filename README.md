@@ -76,6 +76,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — Policy-based sandbox for coding agents: kernel-level file/network limits, credentials injected on egress
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — Self-hosted web UI for local/remote LLMs
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) — Framework for programming LLM pipelines: declarative modules, optimizers tune prompts against a metric
+- [thesysdev/openui](https://github.com/thesysdev/openui) — Generative UI for non-React stacks too: streamed model output rendered as components in React, Vue, Svelte, Angular, SwiftUI, Compose, plus chat apps
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Browser automation CLI for agents: pages as compact text with element refs, one shell call per step
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render) — Generative UI: the model answers with screens built only from components you approve
 
