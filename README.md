@@ -83,4 +83,3 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 ## Reference
 
 - [asgeirtj/system_prompts_leaks](https://github.com/asgeirtj/system_prompts_leaks) — Collected leaked system prompts from AI products
-- [dair-ai/Prompt-Engineering-Guide](https://github.com/dair-ai/Prompt-Engineering-Guide) — Reference guide on prompt engineering
