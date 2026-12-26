@@ -73,6 +73,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [MemPalace/mempalace](https://github.com/MemPalace/mempalace) — Local-first long-term memory for AI agents
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — Converts documents to markdown for LLM use
 - [morluto/rea](https://github.com/morluto/rea) — MCP server for agent-driven reverse engineering of apps and binaries
+- [NVIDIA/garak](https://github.com/NVIDIA/garak) — Vulnerability scanner for LLMs and apps built on them: prompt injection, data leakage, jailbreaks
 - [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — Policy-based sandbox for coding agents: kernel-level file/network limits, credentials injected on egress
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — Self-hosted web UI for local/remote LLMs
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) — Framework for programming LLM pipelines: declarative modules, optimizers tune prompts against a metric
