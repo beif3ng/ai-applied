@@ -67,6 +67,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — Open event-based protocol between agents and app frontends: streamed text, tool calls, shared state, human-in-the-loop
 - [ai-openshell/openshell](https://github.com/ai-openshell/openshell) — Policy-based sandbox for coding agents: kernel-level file/network limits, credentials injected on egress
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — BYOK AI code review CLI from Alibaba: line-level comments on diffs or whole files, CI-ready
+- [anthropics/sandbox-runtime](https://github.com/anthropics/sandbox-runtime) — File and network limits for agents, MCP servers or any command, without a container (beta, Windows in alpha)
 - [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) — MCP server for n8n workflow automation
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Crawls whole sites into LLM-ready markdown or structured data
 - [HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything) — Generates agent-ready CLIs for desktop software (GIMP, LibreOffice, Obsidian, ...), plus a community registry of ready ones
@@ -76,6 +77,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [morluto/rea](https://github.com/morluto/rea) — MCP server for agent-driven reverse engineering of apps and binaries
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — Vulnerability scanner for LLMs and apps built on them: prompt injection, data leakage, jailbreaks
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — Self-hosted web UI for local/remote LLMs
+- [opendatalab/MinerU](https://github.com/opendatalab/MinerU) — Converts PDFs, scans and Office files to markdown/JSON locally, with OCR, tables and formulas
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) — Framework for programming LLM pipelines: declarative modules, optimizers tune prompts against a metric
 - [thesysdev/openui](https://github.com/thesysdev/openui) — Generative UI for non-React stacks too: streamed model output rendered as components in React, Vue, Svelte, Angular, SwiftUI, Compose, plus chat apps
 - [vercel-labs/agent-browser](https://github.com/vercel-labs/agent-browser) — Browser automation CLI for agents: pages as compact text with element refs, one shell call per step
