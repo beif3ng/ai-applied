@@ -65,6 +65,7 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 ## Infra
 
 - [ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui) — Open event-based protocol between agents and app frontends: streamed text, tool calls, shared state, human-in-the-loop
+- [ai-openshell/openshell](https://github.com/ai-openshell/openshell) — Policy-based sandbox for coding agents: kernel-level file/network limits, credentials injected on egress
 - [alibaba/open-code-review](https://github.com/alibaba/open-code-review) — BYOK AI code review CLI from Alibaba: line-level comments on diffs or whole files, CI-ready
 - [czlonkowski/n8n-mcp](https://github.com/czlonkowski/n8n-mcp) — MCP server for n8n workflow automation
 - [firecrawl/firecrawl](https://github.com/firecrawl/firecrawl) — Crawls whole sites into LLM-ready markdown or structured data
@@ -74,7 +75,6 @@ There is no one correct way to use Claude Code and other coding agents. Every en
 - [microsoft/markitdown](https://github.com/microsoft/markitdown) — Converts documents to markdown for LLM use
 - [morluto/rea](https://github.com/morluto/rea) — MCP server for agent-driven reverse engineering of apps and binaries
 - [NVIDIA/garak](https://github.com/NVIDIA/garak) — Vulnerability scanner for LLMs and apps built on them: prompt injection, data leakage, jailbreaks
-- [NVIDIA/OpenShell](https://github.com/NVIDIA/OpenShell) — Policy-based sandbox for coding agents: kernel-level file/network limits, credentials injected on egress
 - [open-webui/open-webui](https://github.com/open-webui/open-webui) — Self-hosted web UI for local/remote LLMs
 - [stanfordnlp/dspy](https://github.com/stanfordnlp/dspy) — Framework for programming LLM pipelines: declarative modules, optimizers tune prompts against a metric
 - [thesysdev/openui](https://github.com/thesysdev/openui) — Generative UI for non-React stacks too: streamed model output rendered as components in React, Vue, Svelte, Angular, SwiftUI, Compose, plus chat apps
